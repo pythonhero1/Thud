@@ -2,6 +2,8 @@
 
 A concept website for a made-up building and renovation company, by [Oderinde Stephen](https://oderindestephen.com). The first screen is a brick wall. Knock it down to see who's cooking behind it.
 
+[Live site](https://thud-alpha.vercel.app)
+
 ![Knock here painted on a brick wall, with a hole showing a person behind it](docs/wall.jpg)
 
 ## What to try
